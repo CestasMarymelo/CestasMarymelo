@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Versão publicada em docs/. CSS e ilustrações incorporados para publicação estática; arquivos originais permanecem no histórico e na pasta cestas-marymelo. -->
+<!-- Versão publicada em docs/. Imagens oficiais do perfil @cestasmarymelo, armazenadas junto ao site. -->
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
@@ -112,6 +112,35 @@
 
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 
+  /* Identidade visual e fotos reais */
+  .logo { display: inline-flex; align-items: center; gap: 12px; white-space: nowrap; color: var(--marrom); }
+  .logo img { width: 64px; height: 64px; border-radius: 50%; object-fit: contain; flex: 0 0 auto; }
+  .logo span { font-size: 1.5rem; }
+  html { scroll-padding-top: 90px; }
+  .instagram-nav { font-weight: 500; }
+  .instagram-hero { display: inline-block; color: var(--marrom); margin-top: 18px; font-size: .95rem; font-weight: 500; text-underline-offset: 3px; }
+  .instagram-hero:hover { text-decoration-thickness: 2px; }
+  .hero .ph { aspect-ratio: 4 / 5; max-height: 600px; }
+  .hero .ph img { object-position: center 57%; }
+  .item .ph { aspect-ratio: 4 / 5; }
+  .item .ph img { object-position: center 58%; }
+  .item .ph img[src="frios.jpg"] { object-position: center; }
+  .item .ph img[src="maternidade.jpg"] { object-fit: contain; }
+  @media (max-width: 820px) {
+    .hero .ph { aspect-ratio: 4 / 5; max-height: 470px; max-width: 450px; width: 100%; margin-inline: auto; }
+    .hero .wrap { gap: 28px; }
+  }
+  @media (max-width: 680px) {
+    header { position: static; }
+    html { scroll-padding-top: 0; }
+    .logo img { width: 50px; height: 50px; }
+    .logo span { font-size: 1.35rem; }
+    nav { gap: 7px 14px; }
+    .hero { padding: 40px 0; }
+    section { padding: 48px 0; }
+    .instagram-hero { margin-top: 16px; }
+  }
+  @media (max-height: 480px) { html { scroll-padding-top: 0; } }
 </style>
 </head>
 
@@ -121,11 +150,12 @@
 <!-- ========= TOPO ========= -->
 <header>
   <div class="wrap">
-    <a class="logo" href="#inicio">Mary Melo</a>
+    <a class="logo" href="#inicio" aria-label="Cestas Mary Melo — início"><img src="logo.jpg" alt="Logo Cestas Mary Melo" width="64" height="64"><span>Cestas Mary Melo</span></a>
     <nav aria-label="Navegação principal">
       <a href="#cestas">Cestas</a>
       <a href="#como-pedir">Como pedir</a>
       <a href="#fotos">Fotos</a>
+      <a class="instagram-nav" href="https://www.instagram.com/cestasmarymelo/" target="_blank" rel="noopener noreferrer">Instagram</a>
       <a class="btn" href="https://wa.me/5592994875854?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20fazer%20uma%20encomenda" target="_blank" rel="noopener">Pedir no WhatsApp</a>
     </nav>
   </div>
@@ -143,9 +173,10 @@
         <a class="btn" href="https://wa.me/5592994875854?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20fazer%20uma%20encomenda" target="_blank" rel="noopener">Fazer meu pedido</a>
         <a class="btn claro" href="#cestas">Ver opções</a>
       </div>
+      <a class="instagram-hero" href="https://www.instagram.com/cestasmarymelo/" target="_blank" rel="noopener noreferrer">Acompanhe nossas cestas no Instagram · @cestasmarymelo</a>
     </div>
-    <!-- FOTO PRINCIPAL: coloque sua foto em assets/img/ e troque o nome no src -->
-    <div class="ph"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iNDAwIiBmaWxsPSIjZGNjOGI5Ii8+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0MCAxNDApIHNjYWxlKDUpIiBmaWxsPSJub25lIiBzdHJva2U9IiM4YTc2NmEiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0zIDEwaDE4bC0yIDEwSDV6Ii8+PHBhdGggZD0iTTcgMTBsNC03TTE3IDEwbC00LTciLz48cGF0aCBkPSJNOSAxNHYzTTEyIDE0djNNMTUgMTR2MyIvPjwvZz4KPC9zdmc+" alt="Ilustração de cesta de café da manhã" fetchpriority="high"></div>
+    <!-- Foto de produto do perfil oficial -->
+    <div class="ph"><img src="hero.jpg" alt="Cesta Mary Melo de café da manhã em caixa de madeira personalizada" fetchpriority="high"></div>
   </div>
 </section>
 
@@ -156,27 +187,27 @@
     <p class="sub">Cada cesta é montada sob encomenda. Conte a ocasião e o orçamento, e a gente sugere o que combina.</p>
     <div class="grade">
       <article class="item">
-        <div class="ph"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iNDAwIiBmaWxsPSIjZWNlMmRiIi8+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0MCAxNDApIHNjYWxlKDUpIiBmaWxsPSJub25lIiBzdHJva2U9IiM4YTc2NmEiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0zIDloMTR2NWE1IDUgMCAwIDEtNSA1SDhhNSA1IDAgMCAxLTUtNXoiLz48cGF0aCBkPSJNMTcgMTBoMmEyIDIgMCAwIDEgMCA0aC0yIi8+PHBhdGggZD0iTTcgMnYzTTExIDJ2M00xNSAydjMiLz48L2c+Cjwvc3ZnPg==" alt="Cesta de café da manhã" loading="lazy"></div>
+        <div class="ph"><img src="cafe.jpg" alt="Cesta de café da manhã" loading="lazy"></div>
         <h3>Café da manhã</h3>
         <p>Pães, frutas, doces e bebidas em uma cesta pronta para surpreender.</p>
       </article>
       <article class="item">
-        <div class="ph"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iNDAwIiBmaWxsPSIjZWNlMmRiIi8+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0MCAxNDApIHNjYWxlKDUpIiBmaWxsPSJub25lIiBzdHJva2U9IiM4YTc2NmEiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjIiIHk9IjciIHdpZHRoPSIyMCIgaGVpZ2h0PSIxMCIgcng9IjIiLz48Y2lyY2xlIGN4PSI4IiBjeT0iMTIiIHI9IjIiLz48cGF0aCBkPSJNMTQgMTBoNU0xNCAxNGg1Ii8+PC9nPgo8L3N2Zz4=" alt="Tábua de frios" loading="lazy"></div>
+        <div class="ph"><img src="frios.jpg" alt="Tábua de frios" loading="lazy"></div>
         <h3>Tábuas de frios</h3>
         <p>Queijos, frios, frutas e espumante em caixas elegantes.</p>
       </article>
       <article class="item">
-        <div class="ph"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iNDAwIiBmaWxsPSIjZWNlMmRiIi8+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0MCAxNDApIHNjYWxlKDUpIiBmaWxsPSJub25lIiBzdHJva2U9IiM4YTc2NmEiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik00IDIwaDE2di02YTIgMiAwIDAgMC0yLTJINmEyIDIgMCAwIDAtMiAyeiIvPjxwYXRoIGQ9Ik00IDE2YzMgMiA1LTIgOCAwczUtMiA4IDAiLz48cGF0aCBkPSJNMTIgMTJWOCIvPjxwYXRoIGQ9Ik0xMiAzYzEuNSAxLjUgMS41IDMgMCA0LTEuNTAwLTEtMS41MDAtMi41MDAgMC00eiIvPjwvZz4KPC9zdmc+" alt="Cesta de aniversário" loading="lazy"></div>
+        <div class="ph"><img src="aniversario.jpg" alt="Cesta de aniversário" loading="lazy"></div>
         <h3>Aniversários</h3>
         <p>Com vela, bolo ou waffle e toque personalizado.</p>
       </article>
       <article class="item">
-        <div class="ph"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iNDAwIiBmaWxsPSIjZWNlMmRiIi8+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0MCAxNDApIHNjYWxlKDUpIiBmaWxsPSJub25lIiBzdHJva2U9IiM4YTc2NmEiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjgiLz48cGF0aCBkPSJNOSAxMHYuMDFNMTUgMTB2LjAxIi8+PHBhdGggZD0iTTkgMTRjMS41MDAgMS41MDAgNC41MDAgMS41MDAgNiAwIi8+PHBhdGggZD0iTTEyIDRjMS0xLjUwMCAyLjUwMC0xLjUwMCAzIDAiLz48L2c+Cjwvc3ZnPg==" alt="Cesta de maternidade" loading="lazy"></div>
+        <div class="ph"><img src="maternidade.jpg" alt="Montagem de fotos do kit maternidade Mary Melo" loading="lazy"></div>
         <h3>Maternidade</h3>
         <p>Para dar boas-vindas ao bebê e mimar a mamãe.</p>
       </article>
       <article class="item">
-        <div class="ph"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iNDAwIiBmaWxsPSIjZWNlMmRiIi8+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0MCAxNDApIHNjYWxlKDUpIiBmaWxsPSJub25lIiBzdHJva2U9IiM4YTc2NmEiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjMiIHk9IjgiIHdpZHRoPSIxOCIgaGVpZ2h0PSI1IiByeD0iMSIvPjxwYXRoIGQ9Ik01IDEzdjdoMTR2LTdNMTIgOHYxMiIvPjxwYXRoIGQ9Ik0xMiA4Yy0yLTQtNi0zLTUgME0xMiA4YzItNCA2LTMgNSAwIi8+PC9nPgo8L3N2Zz4=" alt="Cesta para datas especiais" loading="lazy"></div>
+        <div class="ph"><img src="especial.jpg" alt="Cesta para datas especiais" loading="lazy"></div>
         <h3>Datas especiais</h3>
         <p>Dia das Mães, Dia dos Namorados, Natal e outras ocasiões.</p>
       </article>
@@ -210,7 +241,8 @@
 <section id="fotos">
   <div class="wrap">
     <h2>Fotos das cestas</h2>
-    <p>Veja os modelos no Instagram da Mary Melo, <a href="https://www.instagram.com/cestasmarymelo" target="_blank" rel="noopener">@cestasmarymelo</a>.</p>
+    <p class="sub">Confira mais modelos e novidades no perfil oficial.</p>
+    <a class="btn claro instagram-btn" href="https://www.instagram.com/cestasmarymelo/" target="_blank" rel="noopener noreferrer">Ver fotos no Instagram</a>
   </div>
 </section>
 
@@ -236,5 +268,6 @@
 
 <a class="zap-fixo" href="https://wa.me/5592994875854?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20fazer%20uma%20encomenda" target="_blank" rel="noopener">WhatsApp</a>
 
+<!-- Fonte das imagens: perfil público @cestasmarymelo (foto de perfil, publicações e capa do destaque Kit Maternidade), obtidas em 28/12/2026. -->
 </body>
 </html>
